@@ -1,0 +1,6 @@
+langkah-langkahnya adalah:
+1. Buka folder project di VS Code, kemudian buka terminal di dalamnya. 
+2. Jalankan perintah npm install untuk menginstal seluruh dependency yang dibutuhkan . 
+3. jalankan perintah npm run dev untuk memulai server next js. Perintah ini akan menjalankan website secara lokal pada http://localhost:3000
+
+seluruh library yang perlu diinstall berada di pakage.json
